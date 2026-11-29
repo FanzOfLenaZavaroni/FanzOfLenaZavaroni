@@ -2,7 +2,7 @@ name: Readme Update Workflow
 
 on:
   schedule:
-    - cron: '0 19 * * 6'
+    - cron: '45 16 * * 6'
   workflow_dispatch:
 
 jobs:
